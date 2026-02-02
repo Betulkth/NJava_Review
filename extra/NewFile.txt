@@ -1,0 +1,7 @@
+#Raul is very smart!!!
+#Mon Jul 15 12:15:17 MDT 2024
+Age=25
+FirstName=Betul
+LastName=Karatas Taylor Hayden
+SSN=456-63-99
+School=NeoTech
